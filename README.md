@@ -43,7 +43,7 @@
 
 ## 📄 Resume
 
-📥 **[View My Resume][(YOUR_RESUME_LINK)](https://drive.google.com/file/d/1eLv_R0tE3sZJKFSLjlPacvAUhora2HIT/view?usp=sharing)**
+📥 **[View My Resume](https://drive.google.com/file/d/1eLv_R0tE3sZJKFSLjlPacvAUhora2HIT/view?usp=sharing)**
 
 ---
 
