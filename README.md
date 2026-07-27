@@ -83,6 +83,6 @@ Full-stack travel listing platform inspired by Airbnb.
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: [https://linkedin.com/in/YOUR-LINK](https://www.linkedin.com/in/pragati-chavan-268691259/)
+- 💼 LinkedIn: [Linkedin](https://www.linkedin.com/in/pragati-chavan-268691259/)
 - 🌐 Portfolio: YOUR_PORTFOLIO
 - 📧 Email: pragatipchavan2808@gmail.com
